@@ -1,6 +1,8 @@
 {
-  "versao": "0.0.0",
-  "data": "",
-  "novidades": [],
-  "download": ""
+  "versao": "0.3.0",
+  "data": "2026-12-04",
+  "novidades": [
+    "Envio pelo Gmail com o botão \"Entrar com Google\" (não precisa mais de senha de app)"
+  ],
+  "download": "https://github.com/luciorailander/coletor-gpi-versoes/releases/latest/download/Instalar-Coletor-GPI.exe"
 }
