@@ -1,12 +1,10 @@
 {
-  "versao": "0.5.1",
+  "versao": "0.5.2",
   "data": "2026-12-05",
   "novidades": [
-    "Instalação nova abre um passo a passo de configuração (nome, Gmail institucional, o que cobrar, destinatários, login do GPI e coleta automática)",
-    "Login do GPI guardado: a coleta entra sozinha no GPI quando o login expira (a senha fica criptografada neste computador)",
-    "Sem conta de envio, o painel pede para entrar com o Gmail institucional",
-    "Manual atualizado"
+    "Novo botão \"Resetar sistema\" em Configurações: volta o Coletor ao estado de instalação nova (configurações, login do GPI, conta de envio, coleta automática e sessão do Chrome), com opção de mandar as coletas e o histórico para a Lixeira",
+    "Corrigido: desligar a coleta automática dava erro quando a tarefa do Windows não existia"
   ],
   "download": "https://github.com/luciorailander/coletor-gpi-versoes/releases/latest/download/Instalar-Coletor-GPI.exe",
-  "sha256": "64125cc6980b7f5b80d5fd41877d9d1dadc80098ea1d148c54b8271f15986642"
+  "sha256": "69e890aee5c7b6cfcd5710bf62c99d4b765a49aaabbd4063df4c1c4ac2ff3d10"
 }
