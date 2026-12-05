@@ -1,10 +1,15 @@
 {
-  "versao": "0.4.2",
+  "versao": "0.5.0",
   "data": "2026-12-05",
   "novidades": [
-    "E-mail de cobrança mais enxuto: sem as colunas Cobrança e Setor (remessa). Quantas vezes cada processo foi cobrado continua na aba E-mail (Acompanhamento) e em Indicadores",
+    "Visual novo, com menu lateral",
+    "Tela Hoje: mostra em que passo está a cobrança do dia (coletar, revisar, cobrar) e os processos mais parados",
+    "Processos: lista mais compacta, filtro por faixa de dias e detalhes ao clicar na linha",
+    "Cobranças: envio em três passos e acompanhamento resumido",
+    "Configurações organizadas em grupos, com aviso de alterações não salvas",
+    "Barra de progresso da coleta visível em qualquer tela",
     "Manual atualizado"
   ],
   "download": "https://github.com/luciorailander/coletor-gpi-versoes/releases/latest/download/Instalar-Coletor-GPI.exe",
-  "sha256": "68a2ca4977d31b7b3219f859af0d3756577ea0e0c326c614b9daa623bbd025fe"
+  "sha256": "0a08b28c395248c0606ad685cadee9e1d47e66e25dad1d648b0da89df7a6befa"
 }
