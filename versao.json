@@ -1,11 +1,10 @@
 {
-  "versao": "0.4.1",
+  "versao": "0.4.2",
   "data": "2026-12-05",
   "novidades": [
-    "Corrige o erro \"Não consegui abrir Tramitações e Atividades\": a coleta acompanha as telas atuais do GPI (abre Meus Protocolos pelo menu, fecha o aviso Informativos e não abre abas repetidas)",
-    "Teste rápido não conta mais como erro os protocolos que ficaram fora do limite",
-    "Manual atualizado com a cobrança contínua, Indicadores, novas configurações e o caminho da coleta no GPI"
+    "E-mail de cobrança mais enxuto: sem as colunas Cobrança e Setor (remessa). Quantas vezes cada processo foi cobrado continua na aba E-mail (Acompanhamento) e em Indicadores",
+    "Manual atualizado"
   ],
   "download": "https://github.com/luciorailander/coletor-gpi-versoes/releases/latest/download/Instalar-Coletor-GPI.exe",
-  "sha256": "08a259e7b497ab00de707a5f95a5fecf185e2cfbef003aeb67bf8b5d88e5bbc1"
+  "sha256": "68a2ca4977d31b7b3219f859af0d3756577ea0e0c326c614b9daa623bbd025fe"
 }
