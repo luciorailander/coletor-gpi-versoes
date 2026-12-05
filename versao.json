@@ -1,10 +1,9 @@
 {
-  "versao": "0.5.2",
+  "versao": "0.5.3",
   "data": "2026-12-05",
   "novidades": [
-    "Novo botão \"Resetar sistema\" em Configurações: volta o Coletor ao estado de instalação nova (configurações, login do GPI, conta de envio, coleta automática e sessão do Chrome), com opção de mandar as coletas e o histórico para a Lixeira",
-    "Corrigido: desligar a coleta automática dava erro quando a tarefa do Windows não existia"
+    "\"Caixa a cobrar\" e \"Espécies\" agora são listas suspensas com as opções do GPI, na configuração inicial e em Configurações (com \"Outra (digitar)…\" para casos especiais)"
   ],
   "download": "https://github.com/luciorailander/coletor-gpi-versoes/releases/latest/download/Instalar-Coletor-GPI.exe",
-  "sha256": "69e890aee5c7b6cfcd5710bf62c99d4b765a49aaabbd4063df4c1c4ac2ff3d10"
+  "sha256": "b1097f04de89a632c5c2034cc85f9a074597ec9724a6dfdcee3ffe2f386e844e"
 }
