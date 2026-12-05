@@ -1,15 +1,12 @@
 {
-  "versao": "0.5.0",
+  "versao": "0.5.1",
   "data": "2026-12-05",
   "novidades": [
-    "Visual novo, com menu lateral",
-    "Tela Hoje: mostra em que passo está a cobrança do dia (coletar, revisar, cobrar) e os processos mais parados",
-    "Processos: lista mais compacta, filtro por faixa de dias e detalhes ao clicar na linha",
-    "Cobranças: envio em três passos e acompanhamento resumido",
-    "Configurações organizadas em grupos, com aviso de alterações não salvas",
-    "Barra de progresso da coleta visível em qualquer tela",
+    "Instalação nova abre um passo a passo de configuração (nome, Gmail institucional, o que cobrar, destinatários, login do GPI e coleta automática)",
+    "Login do GPI guardado: a coleta entra sozinha no GPI quando o login expira (a senha fica criptografada neste computador)",
+    "Sem conta de envio, o painel pede para entrar com o Gmail institucional",
     "Manual atualizado"
   ],
   "download": "https://github.com/luciorailander/coletor-gpi-versoes/releases/latest/download/Instalar-Coletor-GPI.exe",
-  "sha256": "0a08b28c395248c0606ad685cadee9e1d47e66e25dad1d648b0da89df7a6befa"
+  "sha256": "3e7d28ce1592f879130337081b5eccd3525826bbe5b557c5cdb95403ad2c01e3"
 }
