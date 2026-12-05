@@ -1,8 +1,16 @@
 {
-  "versao": "0.3.0",
-  "data": "2026-12-04",
+  "versao": "0.4.0",
+  "data": "2026-12-05",
   "novidades": [
-    "Envio pelo Gmail com o botão \"Entrar com Google\" (não precisa mais de senha de app)"
+    "Cobrança contínua: o processo é cobrado em todo envio até mudar de situação; quem saiu aparece em \"Resolvidos desde o último envio\"",
+    "Envio só com a coleta de hoje (o painel coleta antes se precisar) e no máximo uma vez por dia por caixa",
+    "Nova aba Indicadores: evolução, por caixa e setor, mais cobrados, tempo até resolver e visão da equipe",
+    "Planilha Excel (.xlsx) formatada junto com os CSVs",
+    "Dias úteis com feriados, níveis de escalonamento, envio por SMTP e aviso no Teams (opcionais, em Configurações)",
+    "Aviso no Windows (e Teams/e-mail) quando a coleta automática falha",
+    "Coleta mais robusta: novas tentativas e parada com aviso se a tela do GPI mudar; opções de coleta sem janela e coleta rápida",
+    "Atualização confere a assinatura (SHA-256) do instalador antes de rodar"
   ],
-  "download": "https://github.com/luciorailander/coletor-gpi-versoes/releases/latest/download/Instalar-Coletor-GPI.exe"
+  "download": "https://github.com/luciorailander/coletor-gpi-versoes/releases/latest/download/Instalar-Coletor-GPI.exe",
+  "sha256": "3955540d3f2bfd9d0c3d059bab8443c2ff2358ba0364b52c523bfc61b8fa0c19"
 }
