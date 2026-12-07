@@ -1,13 +1,14 @@
 {
-  "versao": "0.6.0",
+  "versao": "0.7.0",
   "data": "2026-12-07",
   "novidades": [
-    "Coleta pela extensão Coletor GPI no seu Chrome: você faz o login no GPI e o painel comanda a coleta, com o progresso na tela",
-    "Botão para instalar a extensão na tela inicial e na aba Coleta (a extensão é obrigatória)",
-    "A extensão não desconecta mais ao trocar de aba",
-    "Coleta agendada abre o GPI numa aba do seu navegador e gera planilha e e-mail sozinha depois do login",
-    "Manual atualizado com a instalação da extensão e a coleta pelo seu Chrome"
+    "Coleta de todas as caixas, não só de Teste e Validação",
+    "Processos arquivados em \"Solicitação Resolvida do Software - TRB\" ficam de fora",
+    "Processos que já têm data de arquivamento não são pesquisados de novo",
+    "Coleta completa e Retomar pela extensão, na aba Coleta e na tela Hoje",
+    "Tela Hoje mostra o estado da extensão, do login e o andamento da coleta",
+    "Manual atualizado"
   ],
   "download": "https://github.com/luciorailander/coletor-gpi-versoes/releases/latest/download/Instalar-Coletor-GPI.exe",
-  "sha256": "7652fe9c515390fc7eb20761519d1e8c7b1a2430d159251be60680e8d947c996"
+  "sha256": "2f911f774a4d7177a1bfd11add6a69b5dc320433075e5bf628163f1ceba3d6e8"
 }
