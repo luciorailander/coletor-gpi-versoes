@@ -1,9 +1,12 @@
 {
-  "versao": "0.5.3",
-  "data": "2026-12-05",
+  "versao": "0.6.0",
+  "data": "2026-12-07",
   "novidades": [
-    "\"Caixa a cobrar\" e \"Espécies\" agora são listas suspensas com as opções do GPI, na configuração inicial e em Configurações (com \"Outra (digitar)…\" para casos especiais)"
+    "Coleta pela extensão Coletor GPI no seu Chrome: você faz o login no GPI e o painel comanda a coleta, com o progresso na tela",
+    "Botão para instalar a extensão na tela inicial e na aba Coleta (a extensão é obrigatória)",
+    "A extensão não desconecta mais ao trocar de aba",
+    "Coleta agendada abre o GPI numa aba do seu navegador e gera planilha e e-mail sozinha depois do login"
   ],
   "download": "https://github.com/luciorailander/coletor-gpi-versoes/releases/latest/download/Instalar-Coletor-GPI.exe",
-  "sha256": "b1097f04de89a632c5c2034cc85f9a074597ec9724a6dfdcee3ffe2f386e844e"
+  "sha256": "0a3b78615851574184440ed6000d6cb11d7c65550088a0005e97fb26296787a2"
 }
