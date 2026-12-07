@@ -1,14 +1,11 @@
 {
-  "versao": "0.7.0",
+  "versao": "0.7.1",
   "data": "2026-12-07",
   "novidades": [
-    "Coleta de todas as caixas, não só de Teste e Validação",
-    "Processos arquivados em \"Solicitação Resolvida do Software - TRB\" ficam de fora",
-    "Processos que já têm data de arquivamento não são pesquisados de novo",
-    "Coleta completa e Retomar pela extensão, na aba Coleta e na tela Hoje",
-    "Tela Hoje mostra o estado da extensão, do login e o andamento da coleta",
-    "Manual atualizado"
+    "Notas de atualização: depois de atualizar, o painel mostra o que mudou na versão nova",
+    "Aviso para recarregar a extensão Coletor GPI quando a versão nova mudar a extensão",
+    "Link \"notas de atualização\" no rodapé com o histórico de todas as versões"
   ],
   "download": "https://github.com/luciorailander/coletor-gpi-versoes/releases/latest/download/Instalar-Coletor-GPI.exe",
-  "sha256": "2f911f774a4d7177a1bfd11add6a69b5dc320433075e5bf628163f1ceba3d6e8"
+  "sha256": "c3e7f9b7a8f38ec65fe48c5a0a7e4768b9cec5332160b786a5e01e8d3249f8b2"
 }
