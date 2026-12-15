@@ -1,14 +1,10 @@
 {
-  "versao": "0.8.3",
+  "versao": "0.8.4",
   "data": "2026-12-15",
   "novidades": [
-    "Extensão: clique no ícone do Coletor GPI para ver o painel, o login no GPI e o andamento da coleta, com os botões Coletar, Retomar, Parar e Abrir painel",
-    "Extensão: guarde o usuário e a senha do GPI na própria extensão (vale antes do login guardado no painel)",
-    "A extensão abre a aba do GPI no Chrome dela, mesmo que o navegador padrão do Windows seja outro",
-    "Ícone com o andamento (%), ! quando há erro e ✓ quando a coleta chega ao painel; aviso do Chrome ao terminar ou falhar",
-    "Se o GPI sair do login no meio da coleta, a extensão entra de novo e continua de onde parou",
-    "A extensão se recarrega sozinha nas próximas atualizações (desta vez ainda é preciso clicar em ↻ em chrome://extensions)"
+    "Extensão: \"Abrir painel\" liga o painel quando ele está fechado e abre a página no Chrome (na primeira vez, o Chrome pergunta se pode abrir o Coletor GPI: marque para sempre permitir)",
+    "Janela da extensão avisa quando o painel está fechado"
   ],
   "download": "https://github.com/luciorailander/coletor-gpi-versoes/releases/latest/download/Instalar-Coletor-GPI.exe",
-  "sha256": "ac2f4ef207f21cffe2b131f4512256a6f85caec4f2b0bead97719f9d38ba3aa0"
+  "sha256": "83ade05cc69d6b9cc7a91ab7a7b0538e9797b81ffecc32d34962e9ca76de20f1"
 }
