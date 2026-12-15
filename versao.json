@@ -1,13 +1,10 @@
 {
-  "versao": "0.8.0",
+  "versao": "0.8.1",
   "data": "2026-12-15",
   "novidades": [
-    "Filtro por situação na aba Processos: Em teste e validação, Em desenvolvimento, Em análise, Com uma pessoa, Com equipe, Concluído, Arquivado e outros",
-    "Nova visão \"Todos os processos\": todos os protocolos que você criou, um por linha, com a situação atual",
-    "Cobranças: enviar só os processos de alguns tipos de situação",
-    "Cobranças: filtro personalizado (campo contém / não contém, faixa de dias e destinatários só daquele envio)",
-    "Planilhas com as colunas Situação e Tipo de situação"
+    "Filtro por caixa em Processos e em Cobranças: cada caixa onde há processo agora, com a quantidade, junto com o filtro de situação",
+    "Envio filtrado por caixa: o e-mail leva só os processos das caixas marcadas, com o nome da caixa no assunto"
   ],
   "download": "https://github.com/luciorailander/coletor-gpi-versoes/releases/latest/download/Instalar-Coletor-GPI.exe",
-  "sha256": "219c668649f2c06470d058d51f7492263126d8ac971cc053a15385d439398f7d"
+  "sha256": "295dbe2371a4abac7a2fe7c09499ff1c192e93e127b070693b392da5fc7795a9"
 }
