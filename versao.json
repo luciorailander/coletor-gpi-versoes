@@ -1,26 +1,10 @@
 {
-  "versao": "0.8.5",
+  "versao": "0.8.6",
   "data": "2026-12-15",
   "novidades": [
-    "# Filtros por situação e por caixa",
-    "Processos: filtre por tipo de situação (Em teste e validação, Em desenvolvimento, Em análise, Com uma pessoa, Com equipe, Concluído, Arquivado e outros) e por caixa, com a quantidade de cada um",
-    "Nova visão \"Todos os processos\": todos os protocolos que você criou, um por linha, com a situação atual",
-    "Planilhas com as colunas Situação e Tipo de situação",
-    "# Cobranças",
-    "Envie só os processos de algumas situações ou caixas; o nome da caixa vai no assunto do e-mail",
-    "Filtro personalizado: campo contém ou não contém, faixa de dias parados e destinatários só daquele envio",
-    "# Login automático no GPI",
-    "Com o usuário e a senha guardados (no painel ou na extensão), a extensão entra no GPI sozinha quando você pede uma coleta",
-    "Uma tentativa por coleta: com a senha errada, o painel avisa e não insiste, para não bloquear o seu usuário",
-    "Se o GPI sair do login no meio da coleta, a extensão entra de novo e continua de onde parou",
-    "# Extensão do Chrome",
-    "Clique no ícone do Coletor GPI no Chrome para ver o painel, o login no GPI e o andamento da coleta, com os botões Coletar, Retomar, Parar e Abrir painel",
-    "Guarde o usuário e a senha do GPI na própria extensão (fica só neste Chrome, e a senha não aparece de volta)",
-    "A extensão abre a aba do GPI no Chrome, mesmo que o navegador padrão do Windows seja outro",
-    "O ícone mostra o andamento (%), ! quando há erro e ✓ quando a coleta chega ao painel; o Chrome avisa quando a coleta termina ou falha",
-    "\"Abrir painel\" liga o painel quando ele está fechado (na primeira vez, o Chrome pergunta se pode abrir o Coletor GPI: marque para sempre permitir)",
-    "A extensão se recarrega sozinha depois de cada atualização"
+    "Processos: os filtros de Situação e Caixa mostram todas as situações e caixas da coleta, com a contagem da visão atual",
+    "As que não têm processos na visão escolhida aparecem com 0; ao clicar, a visão passa para \"Todos os processos\""
   ],
   "download": "https://github.com/luciorailander/coletor-gpi-versoes/releases/latest/download/Instalar-Coletor-GPI.exe",
-  "sha256": "68654932278da8f6617a60b94a065210f8376edb2fbefb0f7d38400e255e3909"
+  "sha256": "f7f924d566a95a9917ee04b3f50d8a2a9a6a46443b5c342bf57393fb89b19819"
 }
