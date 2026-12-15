@@ -1,11 +1,11 @@
 {
-  "versao": "0.8.9",
+  "versao": "0.9.0",
   "data": "2026-12-15",
   "novidades": [
-    "# Extensão do Chrome",
-    "Corrigido: a tela Hoje avisava que a extensão era \"de outra pasta\" (porta ?) mesmo com a extensão certa instalada.",
-    "Depois de atualizar, clique em ↻ no cartão Coletor GPI em chrome://extensions."
+    "# Configurações > Cobrança",
+    "Novo: \"Caixas a cobrar\" aceita várias caixas. Escolha em \"+ Adicionar caixa…\"; cada caixa vira uma etiqueta, e o × tira.",
+    "O processo entra na cobrança se estiver em qualquer uma das caixas escolhidas."
   ],
   "download": "https://github.com/luciorailander/coletor-gpi-versoes/releases/latest/download/Instalar-Coletor-GPI.exe",
-  "sha256": "d203c6d9a16b0ccf89c887fc89f3b102302b61e84a3c5e997c4652b9d6d941a1"
+  "sha256": "e6ab15ae52e768deb67d9c2a090d34dd5697d56e72ec068a88802074675d7725"
 }
