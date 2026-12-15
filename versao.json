@@ -1,10 +1,7 @@
 {
-  "versao": "0.8.6",
+  "versao": "0.8.7",
   "data": "2026-12-15",
-  "novidades": [
-    "Processos: os filtros de Situação e Caixa mostram todas as situações e caixas da coleta, com a contagem da visão atual",
-    "As que não têm processos na visão escolhida aparecem com 0; ao clicar, a visão passa para \"Todos os processos\""
-  ],
+  "novidades": [],
   "download": "https://github.com/luciorailander/coletor-gpi-versoes/releases/latest/download/Instalar-Coletor-GPI.exe",
-  "sha256": "f7f924d566a95a9917ee04b3f50d8a2a9a6a46443b5c342bf57393fb89b19819"
+  "sha256": "53e0e4fbc5d0dd1e6ec5cfe8d16df7aca6bb8d30b644e4620e0a4f92ac66e0a6"
 }
