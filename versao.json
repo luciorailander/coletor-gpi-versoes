@@ -1,11 +1,13 @@
 {
-  "versao": "0.7.1",
-  "data": "2026-12-07",
+  "versao": "0.8.0",
+  "data": "2026-12-15",
   "novidades": [
-    "Notas de atualização: depois de atualizar, o painel mostra o que mudou na versão nova",
-    "Aviso para recarregar a extensão Coletor GPI quando a versão nova mudar a extensão",
-    "Link \"notas de atualização\" no rodapé com o histórico de todas as versões"
+    "Filtro por situação na aba Processos: Em teste e validação, Em desenvolvimento, Em análise, Com uma pessoa, Com equipe, Concluído, Arquivado e outros",
+    "Nova visão \"Todos os processos\": todos os protocolos que você criou, um por linha, com a situação atual",
+    "Cobranças: enviar só os processos de alguns tipos de situação",
+    "Cobranças: filtro personalizado (campo contém / não contém, faixa de dias e destinatários só daquele envio)",
+    "Planilhas com as colunas Situação e Tipo de situação"
   ],
   "download": "https://github.com/luciorailander/coletor-gpi-versoes/releases/latest/download/Instalar-Coletor-GPI.exe",
-  "sha256": "c3e7f9b7a8f38ec65fe48c5a0a7e4768b9cec5332160b786a5e01e8d3249f8b2"
+  "sha256": "219c668649f2c06470d058d51f7492263126d8ac971cc053a15385d439398f7d"
 }
