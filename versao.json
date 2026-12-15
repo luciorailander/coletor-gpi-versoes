@@ -1,16 +1,11 @@
 {
-  "versao": "0.8.8",
+  "versao": "0.8.9",
   "data": "2026-12-15",
   "novidades": [
-    "# Cobranças",
-    "O filtro do envio fica no botão \"Filtrar o envio\", como em Processos: os filtros ligados aparecem como etiquetas com × para tirar.",
-    "O filtro mostra todas as situações e caixas da coleta; as que não têm nada a cobrar ficam com 0.",
-    "# Configurações > Cobrança",
-    "A tela foi organizada em blocos: o que entra na cobrança, dias parado, cores e alertas, coleta e extensão.",
-    "Novo: \"Não cobrar estes protocolos\" tira protocolos da lista, do e-mail e do selo no GPI.",
-    "Novo: escolha a partir de quantos dias fica amarelo (antes era sempre a metade do vermelho), com uma barra mostrando as faixas.",
-    "Novo: a partir de quantas voltas para teste marcar \"voltou\", a cada quantos dias conferir os concluídos e ligar ou desligar o selo no GPI."
+    "# Extensão do Chrome",
+    "Corrigido: a tela Hoje avisava que a extensão era \"de outra pasta\" (porta ?) mesmo com a extensão certa instalada.",
+    "Depois de atualizar, clique em ↻ no cartão Coletor GPI em chrome://extensions."
   ],
   "download": "https://github.com/luciorailander/coletor-gpi-versoes/releases/latest/download/Instalar-Coletor-GPI.exe",
-  "sha256": "5bc52c1e16d2ee3b2193064ed2a1a1baf918f99c1c2b9582806a24b8ff9252c5"
+  "sha256": "d203c6d9a16b0ccf89c887fc89f3b102302b61e84a3c5e997c4652b9d6d941a1"
 }
