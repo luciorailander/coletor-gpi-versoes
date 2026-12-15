@@ -1,10 +1,11 @@
 {
-  "versao": "0.8.1",
+  "versao": "0.8.2",
   "data": "2026-12-15",
   "novidades": [
-    "Filtro por caixa em Processos e em Cobranças: cada caixa onde há processo agora, com a quantidade, junto com o filtro de situação",
-    "Envio filtrado por caixa: o e-mail leva só os processos das caixas marcadas, com o nome da caixa no assunto"
+    "Login automático no GPI pela extensão: com o usuário e a senha guardados em Configurações > Login do GPI, a extensão entra sozinha quando você pede uma coleta",
+    "Uma tentativa por coleta: com a senha errada, o painel mostra o aviso do GPI e não insiste (para não bloquear o seu usuário)",
+    "Recarregue a extensão Coletor GPI no Chrome (↻ em chrome://extensions) depois de atualizar"
   ],
   "download": "https://github.com/luciorailander/coletor-gpi-versoes/releases/latest/download/Instalar-Coletor-GPI.exe",
-  "sha256": "295dbe2371a4abac7a2fe7c09499ff1c192e93e127b070693b392da5fc7795a9"
+  "sha256": "ab19d9eea0c265ff6c63d71b5f7547775dab6b4911188f5343d85d131555df53"
 }
