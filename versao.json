@@ -1,11 +1,17 @@
 {
-  "versao": "0.9.0",
+  "versao": "0.9.1",
   "data": "2026-12-15",
   "novidades": [
-    "# Configurações > Cobrança",
-    "Novo: \"Caixas a cobrar\" aceita várias caixas. Escolha em \"+ Adicionar caixa…\"; cada caixa vira uma etiqueta, e o × tira.",
-    "O processo entra na cobrança se estiver em qualquer uma das caixas escolhidas."
+    "# Processos",
+    "Filtros combinados (situação, caixa, espécie, setor, ano e busca), com favoritos salvos neste computador.",
+    "Novo: \"Excel da lista\" baixa a planilha só com o que está filtrado; \"Imprimir / PDF\" imprime a lista.",
+    "# Cobranças e Coleta",
+    "O filtro do envio pode reaplicar um favorito. Novo resumo pessoal, enviado só ao remetente.",
+    "# Configurações",
+    "Equipe: escolha publicar, consultar ou os dois, com a pasta de envio do resumo e a pasta de consulta.",
+    "Novo bloco \"Backup e histórico\": baixe ou restaure a configuração e veja as alterações recentes.",
+    "Atualização automática: se ligada, busca e abre uma atualização verificada quando o painel estiver livre."
   ],
   "download": "https://github.com/luciorailander/coletor-gpi-versoes/releases/latest/download/Instalar-Coletor-GPI.exe",
-  "sha256": "e6ab15ae52e768deb67d9c2a090d34dd5697d56e72ec068a88802074675d7725"
+  "sha256": "f08b6e5d70b10fab48ef36371c77b0ab39df4cf009915f728c25105431c4e2c7"
 }
