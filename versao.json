@@ -1,7 +1,21 @@
 {
   "versao": "0.8.7",
   "data": "2026-12-15",
-  "novidades": [],
+  "novidades": [
+    "# Extensão do Chrome",
+    "Botão Diagnóstico na janela da extensão: confere a ligação com o painel, a chave, a aba do GPI, o login e as permissões, e diz o que fazer no que não estiver certo.",
+    "Dentro do GPI, os protocolos a cobrar ganham um selo com os dias parado, a cobrança da vez e se voltou para teste (só visual).",
+    "A tela Hoje avisa quando o Chrome está usando a extensão de outra pasta, que não conversa com este painel.",
+    "Depois de atualizar, clique em ↻ no cartão Coletor GPI em chrome://extensions.",
+    "# Coleta automática",
+    "Se a tarefa do Windows não rodar até 10 minutos depois do horário, a extensão faz a coleta (com o Chrome e o painel abertos).",
+    "O envio automático pode usar um filtro: monte em Cobranças e clique em \"Usar este filtro no envio automático\".",
+    "Coleta mais rápida: processos concluídos não são pesquisados de novo; a cada 7 dias a coleta confere todos.",
+    "# Processos e Indicadores",
+    "Linha do tempo no detalhe do processo: por quais caixas passou e quantos dias ficou em cada uma.",
+    "Selo \"voltou 2x\" para processos que voltaram para teste e o quadro \"Voltaram para teste\" em Indicadores.",
+    "Filtros de Processos mais limpos: ficam atrás do botão Filtros, e os ligados aparecem como etiquetas com × para tirar."
+  ],
   "download": "https://github.com/luciorailander/coletor-gpi-versoes/releases/latest/download/Instalar-Coletor-GPI.exe",
   "sha256": "53e0e4fbc5d0dd1e6ec5cfe8d16df7aca6bb8d30b644e4620e0a4f92ac66e0a6"
 }
